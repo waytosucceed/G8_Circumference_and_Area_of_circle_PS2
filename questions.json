@@ -1,0 +1,145 @@
+{
+  "heading": "G8_Area of circle, semicircle and quarter circle, sectors",
+  "topics": [
+    {
+      "heading": "Area of circle, semicircle and quarter circle, sectors",
+      "questions": [
+
+  {
+    "questionNo": 1,
+    "question": ["The radius of a circle is 70 cm. Find its area. (π=",{"fraction":{"numerator":"22","denominator":"7"}},"​)"],
+    "options": [
+      { "text": "12100 cm²" },
+      { "text": "13200 cm²" },
+      { "text": "14400 cm²" },
+      { "text": "15400 cm²" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": ["The area of the circle below is ______cm². (π=3.14) <br> <img  width = '35%' src = './assests/images/question/9.png'>"],
+    "input": [""],
+    "answer": ["1256"]
+  },
+  {
+    "questionNo": 3,
+    "question": ["The area of the circle below is ______cm². (π=3.14) <br> <img  width = '35%' src = './assests/images/question/10.png'>"],
+    "input": [""],
+    "answer": ["314"]
+  },
+  {
+    "questionNo": 4,
+    "question": ["If the area of a circle is 154 cm², find its radius. (π=",{"fraction":{"numerator":"22","denominator":"7"}},")"],
+    "options": [
+      { "text": "7 cm" },
+      { "text": "9 cm" },
+      { "text": "10 cm" },
+      { "text": "11 cm" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": ["If radius of a circle is doubled, then area of semicircle becomes:"],
+    "options": [
+      { "text": "doubled" },
+      { "text": "tripled" },
+      { "text": "four times" },
+      { "text": "half" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["A circle has a circumference 88 cm. Find its area. (π=",{"fraction":{"numerator":"22","denominator":"7"}},"​)"],
+    "options": [
+      { "text": "308 cm²" },
+      { "text": "154 cm²" },
+      { "text": "1232 cm²" },
+      { "text": "616 cm²" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": ["The diameter of a cycle wheel is 1.4 m. Find its area. (π=",{"fraction":{"numerator":"22","denominator":"7"}},"​)"],
+    "options": [
+      { "text": "1.5 m²" },
+      { "text": "1.54 m²" },
+      { "text": "1.6 m²" },
+      { "text": "1.7 m²" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["The area of a semicircle with radius 7 cm is:"],
+    "options": [
+      { "text": "77 cm²" },
+      { "text": "154 cm²" },
+      { "text": "22 cm²" },
+      { "text": "44 cm²" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": ["Circumference of circle = 88 cm. Find the area of the semicircle."],
+    "options": [
+      { "text": "412 cm²" },
+      { "text": "154 cm²" },
+      { "text": "308 cm²" },
+      { "text": "616 cm²" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": ["The area of the shown figure is ______ cm² (π=3.14​)<br> <img  width = '35%' src = './assests/images/question/11.png'>"],
+    "input": [""],
+    "answer": ["78.5"]
+  },
+  {
+    "questionNo": 11,
+    "question": ["The area of the shown figure is ______cm² (π=",{"fraction":{"numerator":"22","denominator":"7"}},"​)<br> <img  width = '35%' src = './assests/images/question/12.png'>"],
+    "input": [""],
+    "answer": ["693"]
+  },
+  {
+    "questionNo": 12,
+    "question": ["The area of the shown figure is ______cm² (π=",{"fraction":{"numerator":"22","denominator":"7"}},")<br> <img  width = '35%' src = './assests/images/question/13.png'>"],
+    "input": [""],
+    "answer": ["77"]
+  },
+  {
+    "questionNo": 13,
+    "question": ["Diameter of quarter circle = 1.4 m. Find its area."],
+    "options": [
+      { "text": "0.0385 m²" },
+      { "text": "38.5 m²" },
+      { "text": "3.85 m²" },
+      { "text": "0.385 m²" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "question": ["Radius of a circle = 7 cm, angle of sector = 45°. Then the area of the sector is ______ cm²<br> <img  width = '35%' src = './assests/images/question/14.png'>"],
+    "input": [""],
+    "answer": ["19.25"]
+  },
+  {
+    "questionNo": 15,
+    "question": ["The area of a sector of angle 120° in a circle of radius 6 cm, is ______ cm² <br> <img  width = '35%' src = './assests/images/question/15.png'>"],
+    "input": [""],
+    "answer": ["37.68"]
+  }
+
+
+]
+
+
+    }
+  ]
+}
